@@ -142,3 +142,18 @@
    - Authored the `README.md` file in Traditional Chinese. It contains a comprehensive overview of the project, including explanations of all subdirectories (`3-1`, `3-2`, `3-3`, `3-4`), the algorithms implemented, and instructions on how to run the scripts.
 2. **write_to_file** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\log.md`)
    - Logged this task.
+
+## Task: Export Conversation Logs
+
+### Tool Calls & Executed Items
+
+1. **view_file** (`C:\Users\User\.gemini\antigravity\brain\94badef0-3ff5-4c11-9eec-9a5081b337fc\.system_generated\logs\overview.txt`)
+   - Read the internal system JSON log of the conversation.
+2. **write_to_file** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\format_log.py`)
+   - Authored a Python script to parse the JSON logs, separating user instructions and AI assistant responses/tool actions into a clean Markdown format.
+3. **run_command** (`python format_log.py`)
+   - Executed the parser script to create `conversation.md`.
+4. **run_command** (`Remove-Item -Path format_log.py`)
+   - Cleaned up the temporary script.
+5. **write_to_file** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\log.md`)
+   - Logged this task.
