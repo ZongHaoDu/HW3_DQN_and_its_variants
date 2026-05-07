@@ -133,3 +133,12 @@
    - Wrote the Traditional Chinese translation of the Rainbow DQN report (based on memory context).
 8. **write_to_file** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\log.md`)
    - Documented the translation task execution.
+
+## Task: Write README.md in Chinese
+
+### Tool Calls & Executed Items
+
+1. **write_to_file** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\README.md`)
+   - Authored the `README.md` file in Traditional Chinese. It contains a comprehensive overview of the project, including explanations of all subdirectories (`3-1`, `3-2`, `3-3`, `3-4`), the algorithms implemented, and instructions on how to run the scripts.
+2. **write_to_file** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\log.md`)
+   - Logged this task.
