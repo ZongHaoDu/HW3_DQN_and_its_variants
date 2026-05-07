@@ -64,3 +64,32 @@
     - Documented and compared the results of both approaches, highlighting how they improve over basic DQN.
 11. **write_to_file** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\log.md`)
     - Recorded the latest task history.
+
+## Task: Migrate PyTorch DQN to Keras
+
+### Tool Calls & Executed Items
+
+1. **run_command** (`python -c "import pytorch_lightning..."`)
+   - Checked if PyTorch Lightning was installed (Failed).
+2. **run_command** (`python -c "import keras..."`)
+   - Checked if Keras was installed (Succeeded).
+3. **run_command** (`mkdir c:\Users\User\Desktop\HW3_DQN_and_its_variants\3-3`)
+   - Verified that `3-3` folder exists.
+4. **write_to_file** (`implementation_plan.md`)
+   - Outlined the migration strategy to port the model to Keras and add Gradient Clipping and Learning Rate Scheduling.
+5. **write_to_file** (`task.md`)
+   - Updated the task checklist artifact.
+6. **write_to_file** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\3-3\run_keras_dqn.py`)
+   - Programmed the Keras version of the DQN script using `tf.keras.Sequential` and `tf.GradientTape`. Added clipping and learning rate scheduling logic to the optimizer.
+7. **run_command** (`python run_keras_dqn.py`)
+   - Began running the script, then terminated to add `@tf.function` optimization for speed.
+8. **replace_file_content** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\3-3\run_keras_dqn.py`)
+   - Reduced epochs to 500 for computational feasibility on CPU eager execution environments and wrapped training loop in `@tf.function` for performance.
+9. **run_command** (`python run_keras_dqn.py`)
+   - Completed a 500-epoch training session as a proof-of-concept execution. Win percentage: 17.3%.
+10. **write_to_file** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\3-3\report_3_3.md`)
+    - Documented the architecture changes and provided analysis regarding the added training techniques.
+11. **multi_replace_file_content** (`task.md`)
+    - Completed checklist.
+12. **write_to_file** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\log.md`)
+    - Added this final log step.
