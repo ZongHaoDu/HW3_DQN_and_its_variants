@@ -93,3 +93,22 @@
     - Completed checklist.
 12. **write_to_file** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\log.md`)
     - Added this final log step.
+
+## Task: Implement Rainbow DQN
+
+### Tool Calls & Executed Items
+
+1. **write_to_file** (`implementation_plan.md`)
+   - Formulated a plan to create a Mini-Rainbow incorporating 5 extensions: Double, Dueling, N-Step, PER, and Noisy Nets.
+2. **write_to_file** (`task.md`)
+   - Set up the checklist for the Rainbow task.
+3. **write_to_file** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\3-4\run_rainbow_dqn.py`)
+   - Implemented the Rainbow integration using PyTorch. Custom logic included a `NoisyLinear` class, priority sampling arrays with Importance Sampling weights, and an N-step tuple accumulator.
+4. **run_command** (`python run_rainbow_dqn.py`)
+   - Executed the Rainbow DQN training script. Testing over 1000 games resulted in a 58.1% win rate.
+5. **multi_replace_file_content** (`task.md`)
+   - Marked the task steps complete.
+6. **write_to_file** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\3-4\report_3_4.md`)
+   - Wrote a technical analysis report breaking down how the 5 components were implemented and synergized, explaining the resulting metrics in the context of the toy Gridworld constraints.
+7. **write_to_file** (`c:\Users\User\Desktop\HW3_DQN_and_its_variants\log.md`)
+   - Saved the logs to the master document.
